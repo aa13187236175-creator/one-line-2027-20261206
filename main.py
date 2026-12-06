@@ -6,7 +6,7 @@ Entry for a make.fun one-liner bounty.
 
 import os
 
-LINE = "In 2027, Bitcoin will trade like a tech stock, gold will trade like a panic button, and AI will write the press release blaming both."
+LINE = "In 2027 Bitcoin trades like a tech stock, gold trades like a panic button, and AI writes the press release blaming both."
 
 
 def main():
